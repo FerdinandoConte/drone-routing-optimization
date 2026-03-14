@@ -151,5 +151,5 @@ MIT — free to use and adapt with attribution.
 **Alberto Balbinot · Jacopo Bellosi · Ferdinando Conte**  
 [github.com/FerdinandoConte](https://github.com/FerdinandoConte)
 
-This project was developed as a university group project for the course *Foundations of Operations Research* at the Università degli Studi di Padova.  
+This project was developed as a university group project for the course *Foundations of Operations Research* at Politecnico di Milano.  
 Refactored and professionalized for public release with the assistance of **[Antigravity](https://antigravity.dev)** (powered by **Google Gemini**), an AI coding agent by Google DeepMind.
