@@ -1,0 +1,2 @@
+python-mip>=1.15
+matplotlib>=3.5
